@@ -1,0 +1,70 @@
+import { Language } from '../types';
+
+export const translations = {
+  en: {
+    title: 'NexusJSON',
+    subtitle: 'Architect',
+    valid: 'Valid JSON',
+    invalid: 'Invalid Syntax',
+    textMode: 'Text',
+    treeMode: 'Tree',
+    format: 'Format',
+    minify: 'Minify',
+    copy: 'Copy',
+    download: 'Download',
+    clear: 'Clear',
+    export: 'Export',
+    exportTitle: 'Export / Convert',
+    exportDesc: 'Convert your JSON to other formats.',
+    import: 'Import',
+    importTitle: 'Import & Convert',
+    importDesc: 'Convert XML, YAML, or CSV to JSON locally.',
+    importPlaceholder: 'Paste XML, YAML, or CSV here...',
+    cancel: 'Cancel',
+    convert: 'Convert',
+    copySuccess: 'Copied!',
+    errorParsing: 'Parsing Error',
+    errorLine: 'Error at line',
+    themeLight: 'Light',
+    themeDark: 'Dark',
+    treeEmpty: 'Valid JSON is required for Tree View.',
+    treeSwitch: 'Switch to Text View',
+    xml: 'XML',
+    yaml: 'YAML'
+  },
+  zh: {
+    title: 'NexusJSON',
+    subtitle: '架构师',
+    valid: 'JSON 有效',
+    invalid: '语法错误',
+    textMode: '文本模式',
+    treeMode: '树状视图',
+    format: '格式化',
+    minify: '压缩',
+    copy: '复制',
+    download: '下载',
+    clear: '清空',
+    export: '导出',
+    exportTitle: '导出 / 转换',
+    exportDesc: '将 JSON 转换为其他格式。',
+    import: '导入',
+    importTitle: '导入 & 转换',
+    importDesc: '本地将 XML, YAML 或 CSV 转换为 JSON',
+    importPlaceholder: '在此粘贴 XML, YAML 或 CSV...',
+    cancel: '取消',
+    convert: '转换',
+    copySuccess: '已复制!',
+    errorParsing: '解析错误',
+    errorLine: '错误行号',
+    themeLight: '亮色',
+    themeDark: '暗色',
+    treeEmpty: '树状视图需要有效的 JSON。',
+    treeSwitch: '切换回文本模式',
+    xml: 'XML',
+    yaml: 'YAML'
+  }
+};
+
+export const t = (lang: Language, key: keyof typeof translations['en']) => {
+  return translations[lang][key] || translations['en'][key];
+};

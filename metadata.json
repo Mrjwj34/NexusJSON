@@ -1,0 +1,5 @@
+{
+  "name": "NexusJSON Architect",
+  "description": "A professional-grade JSON formatter, validator, and editor. Features bi-directional conversion (XML/YAML/CSV to JSON) powered by AI, a visual tree editor with CRUD capabilities, and instant syntax validation.",
+  "requestFramePermissions": []
+}
